@@ -1,1 +1,1 @@
-Welcome to the MultiMiner wiki!
+See [Original Wiki](https://github.com/nwoolls/MultiMiner/wiki) for now
